@@ -1,0 +1,58 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#agihome/discipline",
+      "color": {
+        "a": 1,
+        "rgb": 12039608
+      }
+    },
+    {
+      "query": "tag:#agihome/program",
+      "color": {
+        "a": 1,
+        "rgb": 14720560
+      }
+    },
+    {
+      "query": "tag:#agihome/status/verified",
+      "color": {
+        "a": 1,
+        "rgb": 5752690
+      }
+    },
+    {
+      "query": "tag:#agihome/status/leased",
+      "color": {
+        "a": 1,
+        "rgb": 15117395
+      }
+    },
+    {
+      "query": "tag:#agihome/status/refuted",
+      "color": {
+        "a": 1,
+        "rgb": 13849680
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.48,
+  "repelStrength": 10.5,
+  "linkStrength": 0.9,
+  "linkDistance": 210,
+  "scale": 0.85,
+  "close": false
+}

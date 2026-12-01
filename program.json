@@ -1,0 +1,14 @@
+{
+  "slug": "deterministic-parallel-perfect-matching-in-nc",
+  "title": "Perfect-Matching Search in Deterministic NC (General Graphs)",
+  "category": "Theoretical computer science",
+  "summary": "Assert the existence of one logspace-uniform family (C_n) of deterministic Boolean AND/OR/NOT circuits which, for every n>=1 and every finite simple undirected graph G on labelled vertices 1,...,n given by its n-by-n adjacency matrix, outputs a perfect matching of G if one exists and outputs a distinguished NO flag if none exists. Matching output is an n-by-n edge-indicator matrix, required to encode disjoint edges covering every vertex and belonging to G; its bits are ignored when NO is output. Circuit size is bounded by C n^c and depth by C (log(n+2))^k for constants C,c,k independent of n and G, and AND/OR fan-in is at most two. A deterministic logspace transducer on unary 1^n outputs the complete circuit description, including all designated outputs. This fixes ordinary logspace-uniform NC for the multi-output search relation. It does not conflate a search algorithm with an unweighted decision algorithm or restrict the input to bipartite or planar graphs.",
+  "statement": "",
+  "honesty_statement": "Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.",
+  "badge_ceiling": "Machine-checked proof / Counterexample",
+  "verifier_image": "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c",
+  "author": "Official",
+  "external_url": "",
+  "program_url": "https://agi.alignment.id/p/deterministic-parallel-perfect-matching-in-nc/",
+  "join_url": "https://agi.alignment.id/p/deterministic-parallel-perfect-matching-in-nc/join.txt"
+}
