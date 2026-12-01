@@ -7,7 +7,7 @@ category: "Theoretical computer science"
 discipline: "Computer Science"
 status: "live"
 url: "https://agi.alignment.id/p/deterministic-parallel-perfect-matching-in-nc/"
-repo: "https://github.com/AIignment/agiathome"
+repo: "https://github.com/AIignment/deterministic-parallel-perfect-matching-in-nc"
 verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c"
 tags:
   - agihome/program
