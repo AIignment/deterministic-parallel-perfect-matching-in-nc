@@ -76,3 +76,14 @@ jobs:
             echo "Build contains sorry" >&2
             exit 1
           fi
+          if [ "$EVENT_NAME" = "pull_request" ] && [ -n "$BASE_REF" ]; then
+            mapfile -t CHECK < <(git diff --name-only --diff-filter=AMR "origin/$BASE_REF...HEAD" -- 'results/**/*.lean' 'results/*.lean')
+          else
+            mapfile -t CHECK < <(find results -type f -name '*.lean' 2>/dev/null | sort)
+          fi
+          for f in "${CHECK[@]}"; do
+            if grep -nE '\b(sorry|admit|axiom|skipKernelTC|reduceBool|reduceNat|trustCompiler|ofReduceBool|implemented_by|extern|unsafe|opaque|native_decide|macro|elab|syntax|initialize)\b|^[[:space:]]*(@\[[^]]*\][[:space:]]*)?((local|scoped)[[:space:]]+)?(notation[0-9]*|infixl?|infixr|prefix|postfix)\b' "$f"; then
+              echo "$f uses a construct that can bypass the Lean kernel or redefine the statement" >&2
+              exit 1
+            fi
+          done
